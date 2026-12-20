@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  --zemin: #EEF1F1;
+  --kagit: #FFFFFF;
+  --metin: #22272E;
+  --ikincil: #525B65;
+  --cizgi: #D6DCDE;
+  --vurgu: #223A70;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zemin: #15181C;
+    --kagit: #20252B;
+    --metin: #EEF1F1;
+    --ikincil: #B3BCC4;
+    --cizgi: #363D44;
+    --vurgu: #A9BCE8;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--zemin);
+  color: var(--metin);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+a { color: var(--vurgu); text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--vurgu); outline-offset: 2px; border-radius: 2px; }
+header, main, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.9375rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--cizgi); }
+nav a[aria-current="page"] { color: var(--metin); font-weight: 600; text-decoration: none; }
+main { padding-top: 1.5rem; padding-bottom: 3rem; }
+h1 { font-size: 1.5rem; line-height: 1.5; margin: 0 0 1.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--vurgu); }
+h2 { font-size: 1.0625rem; line-height: 1.6; margin: 2rem 0 0.5rem; color: var(--vurgu); }
+p { margin: 0 0 0.9rem; overflow-wrap: anywhere; }
+ul { list-style: none; margin: 0 0 0.9rem; padding: 0; }
+li { padding-left: 1em; text-indent: -1em; overflow-wrap: anywhere; }
+ul.baglanti li { padding-left: 0; text-indent: 0; }
+.imza p { margin: 0; }
+.imza { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--cizgi); color: var(--ikincil); }
+dl { margin: 0; }
+dl > div { background: var(--kagit); border: 1px solid var(--cizgi); border-bottom-width: 0; padding: 0.6rem 0.9rem; }
+dl > div:first-child { border-radius: 8px 8px 0 0; }
+dl > div:last-child { border-bottom-width: 1px; border-radius: 0 0 8px 8px; }
+dt, dd { display: inline; margin: 0; }
+dt { font-weight: 600; }
+.baslik { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.baslik h1 { margin: 0; padding: 0; border: 0; }
+.baslik img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; border: 1px solid var(--cizgi); flex: none; }
+.kisa { color: var(--ikincil); margin: 0; }
+@media (min-width: 700px) {
+  body { font-size: 1.0625rem; }
+  main { padding-top: 2.25rem; }
+  h1 { font-size: 1.75rem; }
+}
