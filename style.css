@@ -57,3 +57,20 @@ dt { font-weight: 600; }
   main { padding-top: 2.25rem; }
   h1 { font-size: 1.75rem; }
 }
+.indirme { margin: 1.25rem 0 0.5rem; }
+.dugme { display: inline-block; padding: 0.7rem 1.5rem; border-radius: 999px; background: var(--vurgu); color: var(--zemin); font-weight: 600; text-decoration: none; }
+.dugme:focus-visible { outline-offset: 3px; }
+.yakinda { display: inline-block; padding: 0.7rem 1.5rem; border-radius: 999px; border: 1px solid var(--cizgi); background: var(--kagit); color: var(--ikincil); font-weight: 600; }
+h3 { font-size: 1rem; line-height: 1.6; margin: 1.5rem 0 0.35rem; }
+ol.adim { margin: 0 0 0.9rem; padding-left: 1.5rem; }
+ol.adim li { padding-left: 0.25rem; text-indent: 0; margin-bottom: 0.5rem; }
+ul:not(.baglanti):not(.fiyat) { padding-left: 0; }
+ul.fiyat li { padding-left: 0; text-indent: 0; margin-bottom: 0.5rem; }
+.gozen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.5rem 0; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--cizgi); }
+figcaption { font-size: 0.8125rem; line-height: 1.6; color: var(--ikincil); margin-top: 0.4rem; }
+.geri { margin-top: 2rem; }
+@media (min-width: 700px) {
+  .gozen { grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin-left: -3rem; margin-right: -3rem; }
+}
